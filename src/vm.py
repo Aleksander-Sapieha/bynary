@@ -108,8 +108,6 @@ class TextOSVM:
 
                 self.memory[-1][operand] = self.stack.pop()
 
-
-            
             elif opcode == "JUMP":
                 if operand > len(self.program):
                     raise RuntimeError("Invalid jump address")
