@@ -1,7 +1,7 @@
 
 # vm.py
 
-from src.instructions import decode
+from instructions import decode
 
 
 class TextOSVM:

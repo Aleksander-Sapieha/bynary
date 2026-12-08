@@ -1,6 +1,6 @@
 import os
 
-from src.vm import TextOSVM
+from vm import TextOSVM
 
 
 def run_binary(path, output_callback=print):
