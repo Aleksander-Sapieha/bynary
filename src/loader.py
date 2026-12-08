@@ -1,4 +1,3 @@
-
 import struct
 
 MAGIC = b"BYN1"

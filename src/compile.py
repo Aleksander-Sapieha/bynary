@@ -1,9 +1,10 @@
 import struct
 
-MAGIC = b"BYN1"
-VERSION = 1
+MAGIC: bytes = b"BYN1"
+VERSION: int = 1
 
-def compile_tlib(source, output):
+
+def compile_tlib(source: str, output: str) -> None:
     with open(source, "r") as f:
         binary = "".join(f.read().split())
 

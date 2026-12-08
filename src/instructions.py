@@ -1,4 +1,3 @@
-
 INSTRUCTIONS = {
     "PUSH":         0b00000001,
     "POP":          0b00000010,
